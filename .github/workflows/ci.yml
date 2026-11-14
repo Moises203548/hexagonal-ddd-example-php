@@ -17,9 +17,9 @@ jobs:
         run: docker build -t crud-canciones .
   # Despliegue en Render: activar "Auto-Deploy" en el servicio, o guardar el Deploy Hook
   # en el secret RENDER_DEPLOY_HOOK y descomentar:
-  # deploy:
-  #   needs: lint-and-build
-  #   if: github.ref == 'refs/heads/main'
-  #   runs-on: ubuntu-latest
-  #   steps:
-  #     - run: curl -fsS -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
+  deploy:
+     needs: lint-and-build
+     if: github.ref == 'refs/heads/main'
+     runs-on: ubuntu-latest
+     steps:
+       - run: curl -fsS -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
