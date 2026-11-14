@@ -125,3 +125,4 @@ CRUDL de la entidad **Cancion** (nombre, ritmo, duración, álbum, posición en 
 2. `cp .env.example .env` y ajustar `DB_USERNAME` / `DB_PASSWORD`.
 3. Apache (XAMPP) con la carpeta en `htdocs`, o `php -S localhost:8000 -t public` (sin estilos, ver nota).
 4. Docker: `docker compose up --build` y abrir `http://localhost:8080/public/index.php`.
+Aplicación desplegada: https://crud-canciones-r4z5.onrender.com
